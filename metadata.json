@@ -1,18 +1,5 @@
 [
   {
-    "id": "F3dWJ_oTdltolPDS3j1ROS-vFkzriJbe",
-    "plugin": "pdf-plus",
-    "type": "plugin",
-    "language": "zh-cn",
-    "version": "0.40.31",
-    "supported_versions": "0.40.31",
-    "title": "[zh-tw] PDF++",
-    "description": "PDF++ 繁體中文化與微調",
-    "hash": "7af391257af391257af391257af39125",
-    "created_at": "2026-12-19T12:41:20.585Z",
-    "updated_at": "2026-12-19T12:41:20.585Z"
-  },
-  {
     "id": "l8tfP-Bmnj3cJ9rl0hxIm2tXl11n-i1-",
     "plugin": "pdf-plus",
     "type": "plugin",
