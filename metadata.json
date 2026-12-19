@@ -1,18 +1,5 @@
 [
   {
-    "id": "l8tfP-Bmnj3cJ9rl0hxIm2tXl11n-i1-",
-    "plugin": "pdf-plus",
-    "type": "plugin",
-    "language": "zh-cn",
-    "version": "1.0.0",
-    "supported_versions": "0.40.31",
-    "title": "PDF++",
-    "description": "PDF++ Localization & Tweaks",
-    "hash": "3c100c143c100c143c100c143c100c14",
-    "created_at": "2026-12-19T12:41:20.591Z",
-    "updated_at": "2026-12-19T12:41:20.591Z"
-  },
-  {
     "id": "oG4VUbGRSoTwtya1jLWFsm2mSke1xR38",
     "plugin": "copilot",
     "type": "plugin",
